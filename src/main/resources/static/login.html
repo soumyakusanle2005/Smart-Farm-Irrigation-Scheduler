@@ -1,0 +1,97 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Smart Farm Irrigation Scheduler</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+<div class="auth-wrapper">
+    <div class="auth-card">
+
+        <div class="brand-header">
+            <div class="brand-icon">SF</div>
+            <div>
+                <h1 class="brand-title">Smart Farm Irrigation</h1>
+                <p class="brand-subtitle">Sign in to manage zones, valves, and schedules</p>
+            </div>
+        </div>
+
+        <div id="loginAlert" class="alert"></div>
+
+        <!-- Login Form -->
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" class="form-control"
+                       required autocomplete="email">
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" class="form-control"
+                       required autocomplete="current-password">
+            </div>
+
+            <div class="form-row form-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="rememberMe">
+                    <span>Remember me (14 days)</span>
+                </label>
+                <a href="#" id="toggleForgotBtn">Forgot password?</a>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">
+                Sign In
+            </button>
+        </form>
+
+        <!-- Forgot Password Form -->
+        <div id="forgotPanel" class="hidden">
+            <div class="divider"></div>
+            <h2 class="card-title" style="margin-bottom: 12px;">
+                Reset Password
+            </h2>
+
+            <div id="forgotAlert" class="alert"></div>
+
+            <form id="forgotForm">
+                <div class="form-group">
+                    <label for="forgotEmail">Email Address</label>
+                    <input type="email" id="forgotEmail"
+                           class="form-control" required autocomplete="email">
+                </div>
+
+                <div class="form-group">
+                    <label for="forgotNewPassword">New Password (min 6 chars)</label>
+                    <input type="password" id="forgotNewPassword"
+                           class="form-control" minlength="6" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="forgotConfirmPassword">Confirm New Password</label>
+                    <input type="password" id="forgotConfirmPassword"
+                           class="form-control" minlength="6" required>
+                </div>
+
+                <button type="submit" class="btn btn-secondary btn-block">
+                    Reset Password
+                </button>
+            </form>
+        </div>
+
+        <div class="divider"></div>
+
+        <p class="muted" style="text-align: center; margin: 0;">
+            New to Smart Farm?
+            <a href="/register">Create an account</a>
+        </p>
+
+    </div>
+</div>
+
+<script src="/js/auth.js"></script>
+</body>
+</html>
